@@ -1,0 +1,1 @@
+[用好HugePage，告别Linux性能故障](https://www.cnblogs.com/lhrbest/articles/5414373.html)
